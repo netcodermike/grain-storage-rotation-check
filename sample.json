@@ -1,0 +1,55 @@
+{
+  "lots": [
+    {
+      "id": "HR-17",
+      "grade": "Hard red",
+      "received": "2026-11-02",
+      "kg": 800
+    },
+    {
+      "id": "HR-21",
+      "grade": "Hard red",
+      "received": "2026-11-07",
+      "kg": 650
+    },
+    {
+      "id": "SW-03",
+      "grade": "Soft white",
+      "received": "2026-11-11",
+      "kg": 300
+    },
+    {
+      "id": "HR-30",
+      "grade": "Hard red",
+      "received": "2026-11-29",
+      "kg": 700
+    }
+  ],
+  "usage": [
+    {
+      "id": "Production B",
+      "on": "2026-11-18",
+      "grade": "Hard red",
+      "kg": 900
+    },
+    {
+      "id": "Gate log A",
+      "on": "2026-11-17",
+      "grade": "Hard red",
+      "kg": 320,
+      "lot": "HR-21"
+    },
+    {
+      "id": "Soft white transfer",
+      "on": "2026-11-19",
+      "grade": "Soft white",
+      "kg": 325
+    },
+    {
+      "id": "Rush order",
+      "on": "2026-11-20",
+      "grade": "Hard red",
+      "kg": 280
+    }
+  ]
+}
